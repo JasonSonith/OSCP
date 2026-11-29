@@ -17,7 +17,17 @@ type: note
 sudo service postgresql status
 ```
 
-#### Start Postgresql
+#### Start PostgreSQL
 ```bash
 sudo systemctl start postgresql
+```
+
+#### Initiating the Database in Msf
+```bash
+sudo msfdb init
+```
+
+#### Connect to Database
+```bash
+
 ```

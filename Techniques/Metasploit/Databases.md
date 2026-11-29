@@ -55,15 +55,24 @@ msf6 > workspace
 
 #### Creating Workspace
 ```bash
-workspace -a <WORKSPACE NAME>
+msf6 > workspace -a <WORKSPACE NAME>
 ```
 
 #### Use workspace
 ```bash
-workspace <WORKSPACE NAME>
+msf6 > workspace <WORKSPACE NAME>
 ```
 
 #### Workspace help commands
 ```bash
 msf6 > workspace -h
+```
+
+---
+
+## Importing Scan Results
+
+#### Importing stored Nmap Scan
+```bash
+msf6 
 ```

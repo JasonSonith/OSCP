@@ -47,3 +47,10 @@ msf6 > help database
 ---
 
 ## Using the Database
+
+#### Workspaces (Projects/folders)
+```bash
+msf6 > workspace
+```
+
+#### 

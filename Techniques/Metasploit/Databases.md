@@ -97,5 +97,9 @@ MSF - DB Export help commands
 msf6 > db_export -f xml <DIRECTORY TO SAVE RESULTS>
 ```
 - Allows us to export information stored in the msf database
+- Same file can be imported later through `db_import <DIRECTORY OF SAVED RESULTS>`
 
-###
+---
+
+## Hosts
+

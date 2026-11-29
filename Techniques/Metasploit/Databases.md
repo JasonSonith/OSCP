@@ -103,3 +103,7 @@ msf6 > db_export -f xml <DIRECTORY TO SAVE RESULTS>
 
 ## Hosts
 
+#### Hosts help command 
+```bash
+msf6 > hosts -h
+```

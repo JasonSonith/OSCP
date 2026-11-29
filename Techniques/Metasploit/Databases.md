@@ -94,5 +94,8 @@ msf6 > db_nmap -sV -sS <IP>
 
 MSF - DB Export help commands
 ```bash
-msf6 > db_export -h
+msf6 > db_export -f xml <DIRECTORY TO SAVE RESULTS>
 ```
+- Allows us to export information stored in the msf database
+
+###

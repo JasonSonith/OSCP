@@ -84,4 +84,6 @@ msf6 db_import <TARGET>.xml
 
 MSF - NMAP
 ```bash
+msf6 > db_nmap -sV -sS <IP>
 ```
+- Use `hosts` and `services` ater to see hosts and services scanned

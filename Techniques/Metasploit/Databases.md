@@ -39,3 +39,11 @@ sudo msfdb run
 4) `msfconsole -q`
 5) In msf: `db_status`
 
+#### Database Options
+```bash
+msf6 > help database
+```
+
+---
+
+## Using the Database

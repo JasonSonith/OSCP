@@ -53,4 +53,17 @@ msf6 > help database
 msf6 > workspace
 ```
 
-#### 
+#### Creating Workspace
+```bash
+workspace -a <WORKSPACE NAME>
+```
+
+#### Use workspace
+```bash
+workspace <WORKSPACE NAME>
+```
+
+#### Workspace help commands
+```bash
+msf6 > workspace -h
+```

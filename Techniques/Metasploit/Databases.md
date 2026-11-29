@@ -29,5 +29,8 @@ sudo msfdb init
 
 #### Connect to Database
 ```bash
-
+sudo msfdb run
 ```
+
+#### If Database is configured and password is not changable
+1) `msfdb reinit`

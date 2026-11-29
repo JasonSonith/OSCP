@@ -141,4 +141,19 @@ msf6 > hosts -h
 ---
 
 ## Credentials
+- `creds` command displays authenticated credentials stored in metasploits database
 
+#### Types of Credentials
+
+## **Types of credentials**
+
+Metasploit can store more than just usernames and passwords.
+
+|Type|Description|
+|---|---|
+|Password|Plaintext password|
+|NTLM|Windows authentication hash|
+|SSH key|Private key used for SSH authentication|
+|Postgres|PostgreSQL authentication hash|
+|Hash|Other password hashes|
+|Realm|Authentication context, such as an Active Directory domain|

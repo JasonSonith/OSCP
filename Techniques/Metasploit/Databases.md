@@ -86,4 +86,13 @@ MSF - NMAP
 ```bash
 msf6 > db_nmap -sV -sS <IP>
 ```
-- Use `hosts` and `services` ater to see hosts and services scanned
+- Use `hosts` and `services` after nmap scan to see hosts and services scanned
+
+---
+
+## Data Backup
+
+MSF - DB Export help commands
+```bash
+msf6 > db_export -h
+```

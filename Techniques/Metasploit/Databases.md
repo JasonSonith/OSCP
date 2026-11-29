@@ -120,3 +120,7 @@ msf6 > hosts -h
 | `hosts -S Windows`         | Filter results containing Windows         |
 | `hosts -o hosts.csv`       | Export the host table to a CSV file       |
 | `hosts -R`                 | Set `RHOSTS` to the returned IP addresses |
+
+---
+
+## Services

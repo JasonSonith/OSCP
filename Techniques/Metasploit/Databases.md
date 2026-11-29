@@ -74,5 +74,14 @@ msf6 > workspace -h
 
 #### Importing stored Nmap Scan
 ```bash
-msf6 
+msf6 db_import <TARGET>.xml
+```
+- `xml` is preferred for `db_import`
+
+---
+
+## Using NMAP inside MSFconsole
+
+MSF - NMAP
+```bash
 ```

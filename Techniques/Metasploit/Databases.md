@@ -167,4 +167,7 @@ msf6 > hosts -h
 | `creds -o creds.csv` | Export credentials to CSV                    |
 | `creds -v`           | Display full, untruncated hashes             |
 
-#### Loot
+## Loot
+
+- `loot` command displays and manages files and data collected from target machines during a pentest
+- Examples include `/etc/passwd`, `/etc/shadow`, windows password hash dumps, 

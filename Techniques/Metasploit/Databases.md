@@ -9,3 +9,15 @@ type: note
 - Database can be queried directly to see things such as which machine is running smb
 
 ---
+
+## Setting up the Database
+
+#### Finding Status of PostgreSQL
+```bash 
+sudo service postgresql status
+```
+
+#### Start Postgresql
+```bash
+sudo systemctl start postgresql
+```

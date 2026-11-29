@@ -5,4 +5,7 @@ type: note
 ---
 
 ## Overview
-- Metasploit can store i
+- Metasploit can store info of Target through metasploits `PostgreSQL` database 
+- Database can be queried directly to see things such as which machine is running smb
+
+---

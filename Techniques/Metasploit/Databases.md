@@ -145,15 +145,26 @@ msf6 > hosts -h
 
 #### Types of Credentials
 
-## **Types of credentials**
+| Type     | Description                                                |
+| -------- | ---------------------------------------------------------- |
+| Password | Plaintext password                                         |
+| NTLM     | Windows authentication hash                                |
+| SSH key  | Private key used for SSH authentication                    |
+| Postgres | PostgreSQL authentication hash                             |
+| Hash     | Other password hashes                                      |
+| Realm    | Authentication context, such as an Active Directory domain |
 
-Metasploit can store more than just usernames and passwords.
 
-|Type|Description|
-|---|---|
-|Password|Plaintext password|
-|NTLM|Windows authentication hash|
-|SSH key|Private key used for SSH authentication|
-|Postgres|PostgreSQL authentication hash|
-|Hash|Other password hashes|
-|Realm|Authentication context, such as an Active Directory domain|
+#### Useful Commands
+
+| Command              | Purpose                                      |
+| -------------------- | -------------------------------------------- |
+| `creds`              | Display all stored credentials               |
+| `creds -u admin`     | Filter by username                           |
+| `creds -p 445`       | Display credentials associated with port 445 |
+| `creds -s ssh,smb`   | Filter by service                            |
+| `creds -t ntlm`      | Display NTLM hashes                          |
+| `creds -o creds.csv` | Export credentials to CSV                    |
+| `creds -v`           | Display full, untruncated hashes             |
+
+#### Loot

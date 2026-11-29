@@ -107,3 +107,16 @@ msf6 > db_export -f xml <DIRECTORY TO SAVE RESULTS>
 ```bash
 msf6 > hosts -h
 ```
+
+#### Useful options
+
+| Command                    | Purpose                                   |
+| -------------------------- | ----------------------------------------- |
+| `hosts`                    | Display all stored hosts                  |
+| `hosts -a <IP>`            | Manually add a host                       |
+| `hosts -d <IP>`            | Delete a host                             |
+| `hosts -u`                 | Only display hosts marked as up           |
+| `hosts -c address,os_name` | Only display specific columns             |
+| `hosts -S Windows`         | Filter results containing Windows         |
+| `hosts -o hosts.csv`       | Export the host table to a CSV file       |
+| `hosts -R`                 | Set `RHOSTS` to the returned IP addresses |

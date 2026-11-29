@@ -34,3 +34,8 @@ sudo msfdb run
 
 #### If Database is configured and password is not changable
 1) `msfdb reinit`
+2) `cp /usr/share/metasploit-framework/config/database.yml ~/.msf4/`
+3) `sudo service postgresql restart`
+4) `msfconsole -q`
+5) In msf: `db_status`
+

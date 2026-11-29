@@ -124,3 +124,21 @@ msf6 > hosts -h
 ---
 
 ## Services
+
+#### Useful Options
+
+| Command                    | Purpose                                                   |
+| -------------------------- | --------------------------------------------------------- |
+| `services`                 | Display all stored services                               |
+| `services -p 445`          | Display services running on port 445                      |
+| `services -s ssh`          | Display SSH services                                      |
+| `services -r tcp`          | Filter by TCP protocol                                    |
+| `services -u`              | Only display services marked as up                        |
+| `services -S Apache`       | Search for services containing Apache                     |
+| `services -o services.csv` | Export services to a CSV file                             |
+| `services -p 445 -R`       | Populate `RHOSTS` with hosts running services on port 445 |
+
+---
+
+## Credentials
+

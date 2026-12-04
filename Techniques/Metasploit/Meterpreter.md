@@ -27,3 +27,5 @@ meterpreter > lsa_dump_sam
 ```bash
 meterpreter > lsa_dump_secrets
 ```
+- Secrets that windows needs to use
+

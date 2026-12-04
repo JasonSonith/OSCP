@@ -1,3 +1,8 @@
+---
+permalink: oscp/techniques/metasploit/meterpreter
+title: Meterpreter
+type: note
+---
 
 ## Using Meterpreter
 
@@ -28,4 +33,3 @@ meterpreter > lsa_dump_sam
 meterpreter > lsa_dump_secrets
 ```
 - Secrets that windows needs to use
-

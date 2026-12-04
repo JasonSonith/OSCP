@@ -3,5 +3,9 @@
 
 #### Scanning Targets
 ```bash
-db_nmap -sV -p- -T5 
+db_nmap -sV -p- -T5 <IP>
 ```
+
+- can check the results with the `hosts` and `services` command
+
+### Backgroubnd

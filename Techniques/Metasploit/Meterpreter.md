@@ -8,4 +8,8 @@ db_nmap -sV -p- -T5 <IP>
 
 - can check the results with the `hosts` and `services` command
 
-### Backgroubnd
+#### Backgrounding Session
+```bash
+meterpreter > bg
+```
+

@@ -1,4 +1,13 @@
 
 ## General Hashcat syntax
 ```bash
+hashcat -a 0 -m 0 <hashes> [wordlist, rule, mask, ...]
+```
+- `-a` is the attack mode
+- `-m` hash type
+- `[wordlist, rule, mask, ...]` is a placeholder for additional arguments that depend on the attack mode
+
+#### Different Hash Types in Hashcat
+```bash
+hashcat --help
 ```

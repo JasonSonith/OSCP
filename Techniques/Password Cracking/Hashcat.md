@@ -29,5 +29,9 @@ hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 
 #### Seeing Different Types of Rules
 ```bash
-
+ls -la /usr/share/hashcat/rules
 ```
+- Rules are used to perform modifications to password and generate more guesses
+- `best64.rule` can be used to generate 64 different password word modifications
+
+###

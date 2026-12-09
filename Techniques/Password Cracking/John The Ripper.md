@@ -30,8 +30,14 @@ john --wordlist=<WORDLIST FILE> <hash_file>
 
 ## Incremental Mode
 
+#### Default Mode
 ```bash
 john --incremental <hash_file>
 ```
 - Builds password guesses from individual guesses 
 - Guesses human patterns first and random strings fast
+
+#### Target only numeric PINS/passwrds
+```bash
+john --incremental=Digits <hash_file>
+```

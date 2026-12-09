@@ -42,7 +42,7 @@ hashcat -a 3 -m 0 <HASH> <CHARSETS>
 | ?s     | «space»!"#$%&'()*+,-./:;<=>?@[]^_`{ |
 | ?a     | ?l?u?d?s                            |
 | ?b     | 0x00 - 0xff                         |
-- `'?u?l?l?l?l?d?s'` is one capital letter, 
+- `'?u?l?l?l?l?d?s'` is 1 capital letter, 4 lowercase, 1 digit, 1 special character
 
 ---
 

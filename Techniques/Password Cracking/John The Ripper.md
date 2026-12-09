@@ -24,4 +24,13 @@ john --single passwd
 ```bash
 john --wordlist=<WORDLIST FILE> <hash_file>
 ```
-- Creates a hash of all entries on wordlist and compares it against hash_file
+- Creates a hash of all entries on wordlist and compares it against hash file
+
+---
+
+## Incremental Mode
+
+```bash
+john --incremental <hash_file>
+```
+- Builds password guesses from individual guesses

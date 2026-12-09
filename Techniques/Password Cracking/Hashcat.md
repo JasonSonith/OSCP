@@ -22,3 +22,12 @@ hashcat --help
 hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 ```
 - User provides hashtype and wordlist info for this attack for bruteforcing against a wordlist
+
+---
+
+## Rulesets
+
+#### Seeing Different Types of Rules
+```bash
+
+```

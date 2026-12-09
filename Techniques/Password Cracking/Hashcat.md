@@ -11,3 +11,8 @@ hashcat -a 0 -m 0 <hashes> [wordlist, rule, mask, ...]
 ```bash
 hashcat --help
 ```
+- `hashid -m <hash>` can also be used to identify the hash type
+
+---
+
+## Attack Modes

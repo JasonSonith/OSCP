@@ -33,4 +33,4 @@ john --wordlist=<WORDLIST FILE> <hash_file>
 ```bash
 john --incremental <hash_file>
 ```
-- Builds password guesses from individual guesses
+- Builds password guesses from individual guesses 

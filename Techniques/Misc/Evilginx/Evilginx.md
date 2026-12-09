@@ -1,3 +1,9 @@
+---
+title: Evilginx
+type: note
+permalink: oscp/techniques/misc/evilginx/evilginx
+---
+
 # Evilginx lab — local, self-contained
 
 This folder contains a practice setup for [evilginx2](https://github.com/kgretzky/evilginx2)

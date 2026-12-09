@@ -19,3 +19,8 @@ john --single passwd
 ---
 
 ## Wordlist Mode
+
+#### Supplying Wordlist
+```bash
+john --wordlist=<WORDLIST FILE> <hash_file>
+```

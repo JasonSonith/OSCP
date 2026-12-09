@@ -32,16 +32,17 @@ hashcat -a 3 -m 0 <HASH> <CHARSETS>
 ```
 
 #### Charset Table
-|Symbol|Charset|
-|---|---|
-|?l|abcdefghijklmnopqrstuvwxyz|
-|?u|ABCDEFGHIJKLMNOPQRSTUVWXYZ|
-|?d|0123456789|
-|?h|0123456789abcdef|
-|?H|0123456789ABCDEF|
-|?s|«space»!"#$%&'()*+,-./:;<=>?@[]^_`{|
-|?a|?l?u?d?s|
-|?b|0x00 - 0xff|
+| Symbol | Charset                             |
+| ------ | ----------------------------------- |
+| ?l     | abcdefghijklmnopqrstuvwxyz          |
+| ?u     | ABCDEFGHIJKLMNOPQRSTUVWXYZ          |
+| ?d     | 0123456789                          |
+| ?h     | 0123456789abcdef                    |
+| ?H     | 0123456789ABCDEF                    |
+| ?s     | «space»!"#$%&'()*+,-./:;<=>?@[]^_`{ |
+| ?a     | ?l?u?d?s                            |
+| ?b     | 0x00 - 0xff                         |
+- `'?u?l?l?l?l?d?s'` is one capital letter, 
 
 ---
 

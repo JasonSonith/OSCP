@@ -41,3 +41,8 @@ john --incremental <hash_file>
 ```bash
 john --incremental=Digits <hash_file>
 ```
+
+#### Limiting Password Length
+```bash
+john --incremental=Alnum --min-length=<INT> --max-length=<INT> <hash_file>
+```

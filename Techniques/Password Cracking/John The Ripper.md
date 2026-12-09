@@ -54,3 +54,11 @@ john --incremental=Alnum --min-length=<INT> --max-length=<INT> <hash_file>
 ```bash
 hashid -j <HASH>
 ```
+
+---
+
+## Cracking Files
+
+```
+<tool> 
+```

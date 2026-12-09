@@ -49,3 +49,8 @@ john --incremental=Alnum --min-length=<INT> --max-length=<INT> <hash_file>
 
 ---
 
+## Identifying Hash Formats
+
+```bash
+hashid -j <HASH>
+```

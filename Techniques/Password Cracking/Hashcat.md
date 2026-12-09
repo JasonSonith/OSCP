@@ -16,3 +16,9 @@ hashcat --help
 ---
 
 ## Attack Modes
+
+#### Dictionary (`-a`)
+```bash
+hashcat -a 0 -m <HASHTYPE <HASH>
+```
+- 

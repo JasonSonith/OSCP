@@ -23,6 +23,9 @@ hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 ```
 - User provides hashtype and wordlist info for this attack for bruteforcing against a wordlist
 
+#### Mask Attack
+
+
 ---
 
 ## Rulesets
@@ -34,4 +37,7 @@ ls -la /usr/share/hashcat/rules
 - Rules are used to perform modifications to password and generate more guesses
 - `best64.rule` can be used to generate 64 different password word modifications
 
-###
+#### Using Ruleset
+```bash
+hashcat -a 0 -m 0 1b0556a75770563578569ae21392630c /usr/share/wordlists/rockyou.txt -r /usr/share/hashcat/rules/best64.rule
+```

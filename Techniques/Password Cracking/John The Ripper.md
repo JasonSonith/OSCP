@@ -34,3 +34,4 @@ john --wordlist=<WORDLIST FILE> <hash_file>
 john --incremental <hash_file>
 ```
 - Builds password guesses from individual guesses 
+- Guesses human patterns first and random strings fast

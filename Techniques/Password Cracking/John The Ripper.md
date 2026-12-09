@@ -24,3 +24,4 @@ john --single passwd
 ```bash
 john --wordlist=<WORDLIST FILE> <hash_file>
 ```
+- Creates a hash of all entries on wordlist and compares it against hash_file

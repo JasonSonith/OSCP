@@ -19,6 +19,6 @@ hashcat --help
 
 #### Dictionary (`-a`)
 ```bash
-hashcat -a 0 -m <HASHTYPE <HASH>
+hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 ```
-- 
+- User provides hashtype and wordlist info for this attack for bruteforcing against a wordlist

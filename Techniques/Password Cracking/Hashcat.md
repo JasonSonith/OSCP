@@ -24,7 +24,12 @@ hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 - User provides hashtype and wordlist info for this attack for bruteforcing against a wordlist
 
 #### Mask Attack
+- Used to define characteristics of the passwords like how many characters it is, how many numbers there are, etc
 
+#### General Syntax (`-a 3`)
+```bash
+hashcat -a 3 -m 0 <HASH> <RU
+```
 
 ---
 

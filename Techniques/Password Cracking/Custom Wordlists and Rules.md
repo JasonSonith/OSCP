@@ -49,3 +49,10 @@ cewl <WEBSITE> -d <DEPTH:INT> -m <MINIMUM LENGTH OF WORD:INT> --lowercase -w <WO
 ```
 - `cewl` spiders a web application and extracts unique words that could be passwords
 
+
+---
+
+## Creating Password list and making viable passwords
+
+```
+```

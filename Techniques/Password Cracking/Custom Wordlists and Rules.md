@@ -15,6 +15,28 @@ type: note
 
 #### Creating a Custom Rule
 ```bash
+SonithGT@htb[/htb]$ cat custom.rule
 
+:
+c
+so0
+c so0
+sa@
+c sa@
+c sa@ so0
+$!
+$! c
+$! so0
+$! sa@
+$! c so0
+$! c sa@
+$! so0 sa@
+$! c so0 sa@
 ```
+
+#### Using a custom rule on a password
+```bash
+hashcat --force password.list -r custom.rule --stdout | sort -u > mut_password.list
+```
+- `mut_password.list` becomes the password list of all the mutatio
 

@@ -48,7 +48,7 @@ john ssh.hash --show
 
 #### 1) Use `office2john.py` to obtain hash
 ```bash
-office2john.py <FILE>.docx > <FILE TO SAVE HASH>.hash
+office2john.py <FILE>.docx > > <FILE TO SAVE HASH>.hash
 ```
 
 #### 2) Crack hash

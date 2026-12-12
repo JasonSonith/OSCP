@@ -38,5 +38,13 @@ $! c so0 sa@
 ```bash
 hashcat --force password.list -r custom.rule --stdout | sort -u > mut_password.list
 ```
-- `mut_password.list` becomes the password list of all the mutatio
+- `mut_password.list` becomes the password list of all the mutations that `custom.list` applied to `password.list`
+- One of the best rulesets for hashcat is `best64.rule`
+
+---
+
+## Generating Wordlists using CeWL
+```bash
+cewl 
+```
 

@@ -60,3 +60,9 @@ john --wordlist=<WORDLIST FILE> <FILE>.hash
 ```bash
 john <file>.hash --show
 ```
+
+---
+## Searching for other tools to crack other files
+```bash
+locate *2john*
+```

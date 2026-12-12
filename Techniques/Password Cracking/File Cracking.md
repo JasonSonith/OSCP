@@ -22,3 +22,5 @@ grep -rnE '^\-{5}BEGIN [A-Z0-9]+ PRIVATE KEY\-{5}$' /* 2>/dev/null
 ssh-keygen -yf <PATH TO SSH KEY>
 ```
 - A unencrypted file will produce text no problem
+
+#### Using ``

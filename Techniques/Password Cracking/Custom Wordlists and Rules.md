@@ -54,5 +54,7 @@ cewl <WEBSITE> -d <DEPTH:INT> -m <MINIMUM LENGTH OF WORD:INT> --lowercase -w <WO
 
 ## Creating Password list and making viable passwords
 
+```bash
+hashcat --stdout -a 1 <left_wordlist> <right_wordlist> > <output file>
 ```
-```
+`-a 1` io

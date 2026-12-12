@@ -57,4 +57,8 @@ cewl <WEBSITE> -d <DEPTH:INT> -m <MINIMUM LENGTH OF WORD:INT> --lowercase -w <WO
 ```bash
 hashcat --stdout -a 1 <left_wordlist> <right_wordlist> > <output file>
 ```
-`-a 1` io
+- `-a 1` is combination mode
+- `--stdout` generate password candidates directory to terminal
+
+#### Using awk to grab password of certain length
+``

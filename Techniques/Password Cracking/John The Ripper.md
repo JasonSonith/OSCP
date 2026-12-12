@@ -1,3 +1,9 @@
+---
+permalink: oscp/techniques/password-cracking/john-the-ripper
+title: John The Ripper
+type: note
+---
+
 
 
 ## Single Cracking Mode

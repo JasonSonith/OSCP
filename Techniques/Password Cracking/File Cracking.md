@@ -16,3 +16,8 @@ $ for ext in $(echo ".xls .xls* .xltx .od* .doc .doc* .pdf .pot .pot* .pp*");do 
 ```bash
 grep -rnE '^\-{5}BEGIN [A-Z0-9]+ PRIVATE KEY\-{5}$' /* 2>/dev/null
 ```
+
+#### How to see if SSH key is ecrypted
+```bash
+ssh-keygen -yf <PATH TO SSH KEY>
+```

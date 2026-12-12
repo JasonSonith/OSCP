@@ -42,4 +42,13 @@ john --wordlist=<PATH TO WORDLIST> ssh.hash
 john ssh.hash --show
 ```
 
--
+---
+
+## Cracking `.docx` files
+
+#### 1) Use `office2john.py` to obtain hash
+```bash
+office2john.py <FILE>.docx > <FILE TO SAVE HASH>.hash
+```
+
+#### 2) 

@@ -45,6 +45,7 @@ hashcat --force password.list -r custom.rule --stdout | sort -u > mut_password.l
 
 ## Generating Wordlists using CeWL
 ```bash
-cewl 
+cewl <WEBSITE> -d <DEPTH:INT> -m <MINIMUM LENGTH OF WORD:INT> --lowercase -w <WORDLIST TO SAVE IT AS>
 ```
+- ``
 

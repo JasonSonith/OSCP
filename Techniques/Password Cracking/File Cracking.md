@@ -23,7 +23,10 @@ ssh-keygen -yf <PATH TO SSH KEY>
 ```
 - A unencrypted file will produce text no problem
 
-#### Using `ssh2john.py` to crack ssh keys
+---
+
+## Cracking SSH Keys
+#### 1) Using `ssh2john.py` to crack ssh keys
 ```bash
 ssh2john.py <SSH KEY> > ssh.hash
 ```
@@ -31,5 +34,5 @@ ssh2john.py <SSH KEY> > ssh.hash
 
 #### Run this after running `ssh2john.py`
 ```bash
-john --wordl
+john --wordlist=<PATH TO WORDLIST> ssh.hash
 ```

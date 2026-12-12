@@ -32,7 +32,14 @@ ssh2john.py <SSH KEY> > ssh.hash
 ```
 - Produces the hash of the file 
 
-#### Run this after running `ssh2john.py`
+#### 2) Run this after running `ssh2john.py`
 ```bash
 john --wordlist=<PATH TO WORDLIST> ssh.hash
 ```
+
+#### 3) View `ssh.hash` after cracking it to see password
+```bash
+john ssh.hash --show
+```
+
+-

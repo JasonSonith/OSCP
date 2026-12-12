@@ -13,3 +13,8 @@ type: note
 |`sXY`| Replace all instances of X with Y                |
 |`$!`| Add the exclamation character at the end         |
 
+#### Creating a Custom Rule
+```bash
+
+```
+

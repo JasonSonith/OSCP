@@ -61,4 +61,6 @@ hashcat --stdout -a 1 <left_wordlist> <right_wordlist> > <output file>
 - `--stdout` generate password candidates directory to terminal
 
 #### Using awk to grab password of certain length
-``
+```bash
+awk 'length($0) >= <INT PASSWORD LENGTH>' <INPUT PASSWORD FILE> > <OUTPUT PASSWORD FILE>
+```

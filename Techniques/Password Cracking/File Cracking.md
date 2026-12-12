@@ -51,4 +51,12 @@ john ssh.hash --show
 office2john.py <FILE>.docx > <FILE TO SAVE HASH>.hash
 ```
 
-#### 2) 
+#### 2) Crack hash
+```bash
+john --wordlist=<WORDLIST FILE> <FILE>.hash
+```
+
+#### 3) Show hash
+```bash
+john <file>.hash --show
+```

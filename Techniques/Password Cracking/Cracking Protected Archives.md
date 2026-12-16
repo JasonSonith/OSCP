@@ -11,3 +11,7 @@ zip2john <ZIP FILE> > zip.hash
 ```bash
 john --wordlist=rockyou.txt zip.hash
 ```
+
+---
+
+## Cracking OpenSSL encrypted GZIP files

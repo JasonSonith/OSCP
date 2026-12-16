@@ -25,4 +25,9 @@ file <FILE>.gzip
 ```bash
 for i in $(cat <WORDLIST>.txt);do openssl enc -aes-256-cbc -d -in GZIP.gzip -k $i 2>/dev/null| tar xz;done
 ```
-- Chec
+- Check if the zip is extracted using `ls` afterwards
+
+---
+
+## Cracking Bit locker-encrypted drives
+- *Bitlocker* is a FDE feature for the Windows OS

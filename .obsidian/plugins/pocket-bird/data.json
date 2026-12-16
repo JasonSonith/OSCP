@@ -10,7 +10,8 @@
   "unlockedHats": [
     "none",
     "straw-hat",
-    "top-hat"
+    "top-hat",
+    "cowboy-hat"
   ],
   "currentHat": "straw-hat",
   "settings": {}

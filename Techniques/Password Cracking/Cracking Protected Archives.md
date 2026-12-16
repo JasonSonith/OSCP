@@ -63,7 +63,7 @@ SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker
 SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 ```
 
-#### 3) Use `losetup` to configure VHD as loop device
+#### 3) Use `lsblk` to find `FSTYPE`
 ```bash
 sudo losetup -f -P <FILE>.vhd
 ```

@@ -73,14 +73,12 @@ sudo losetup -fP --show <FILE>.vhd
 lsblk -o NAME,SIZE,TYPE,FSTYPE
 ```
 
-#### 5) 
-
-#### 4) Decrypted Drive using `dislocker`
+#### 5) Decrypted Drive using `dislocker`
 ```bash
-sudo dislocker /dev/loop0p2 -<PASSWORD> -- /media/bitlocker
+sudo dislocker /dev/<loop device> u-<PASSWORD> -- /media/bitlocker
 ```
 
-#### 5) Mount the drive
+#### 6) Mount the drive
 ```bash
 sudo mount -o loop /media/bitlocker/dislocker-file /media/bitlockermount
 ```

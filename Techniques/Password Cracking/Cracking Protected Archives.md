@@ -67,4 +67,8 @@ SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker SonithGT@htb[/htb]$ sudo mkdi
 sudo losetup -f -P <FILE>.vhd
 ```
 
-#### 4) 
+#### 4) Decrypted Drive using `dislocker`
+```bash
+sudo dislocker /dev/loop0p2 -<PASSWORD> -- /media/bitlocker
+```
+

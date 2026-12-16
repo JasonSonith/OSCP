@@ -75,7 +75,7 @@ lsblk -o NAME,SIZE,TYPE,FSTYPE
 
 #### 5) Decrypted Drive using `dislocker`
 ```bash
-sudo dislocker /dev/<loop device> u-<PASSWORD> -- /media/bitlocker
+sudo dislocker -V /dev/<loop device> -u<PASSWORD> -- /media/bitlocker
 ```
 
 #### 6) Mount the drive

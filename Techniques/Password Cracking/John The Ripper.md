@@ -1,18 +1,3 @@
----
-<<<<<<< HEAD
-title: John The Ripper
-type: note
-permalink: oscp/techniques/password-cracking/john-the-ripper
----
-=======
-permalink: oscp/techniques/password-cracking/john-the-ripper
-title: John The Ripper
-type: note
----
-
-
->>>>>>> origin/main
-
 ## Single Cracking Mode
 
 #### Password File found for Single cracking mode

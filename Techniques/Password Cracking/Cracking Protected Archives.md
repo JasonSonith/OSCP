@@ -21,4 +21,8 @@ john --wordlist=rockyou.txt zip.hash
 file <FILE>.gzip
 ```
 
-#### 2) 
+#### 2) Check if the password is in a wordlist
+```bash
+for i in $(cat <WORDLIST>.txt);do openssl enc -aes-256-cbc -d -in GZIP.gzip -k $i 2>/dev/null| tar xz;done
+```
+- Chec

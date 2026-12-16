@@ -34,5 +34,7 @@ for i in $(cat <WORDLIST>.txt);do openssl enc -aes-256-cbc -d -in GZIP.gzip -k $
 
 #### 1) Use `bitlocker2john` to extract all four hashes
 ```bash
-bitlocker2john -i 
+bitlocker2john -i <FILE>.vhd > backup.hashes
 ```
+
+#### 2) 

@@ -41,3 +41,8 @@ bitlocker2john -i <FILE>.vhd > backup.hashes
 ```bash
 grep "bitlocker\$0" backup.hashes > backup.hash
 ```
+
+#### 3) Use hashcat to crack the hash
+```bash
+hashcat 
+```

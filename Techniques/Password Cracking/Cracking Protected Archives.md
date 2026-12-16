@@ -98,3 +98,4 @@ cd /media/bitlockermount
 #### Unmounting
 1) `sudo umount /media/bitlockermount`
 2) `sudo umount /media/bitlocker`
+3) Detach loop deivc

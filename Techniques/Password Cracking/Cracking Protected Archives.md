@@ -65,8 +65,10 @@ SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 
 #### 3) Use `lsblk` to find `FSTYPE`
 ```bash
-sudo losetup -f -P <FILE>.vhd
+lsblk -o NAME,SIZE,TYPE,FSTYPE
 ```
+
+#### 4) 
 
 #### 4) Decrypted Drive using `dislocker`
 ```bash

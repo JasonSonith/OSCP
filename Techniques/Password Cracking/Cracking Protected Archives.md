@@ -15,3 +15,10 @@ john --wordlist=rockyou.txt zip.hash
 ---
 
 ## Cracking OpenSSL encrypted GZIP files
+
+#### 1) Check if the `gzip` file is password protect
+```bash
+file <FILE>.gzip
+```
+
+#### 2) 

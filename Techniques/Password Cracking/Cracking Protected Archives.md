@@ -44,5 +44,5 @@ grep "bitlocker\$0" backup.hashes > backup.hash
 
 #### 3) Use hashcat to crack the hash
 ```bash
-hashcat 
+hashcat -a 0 -m 22100 <HASH> <WORDLIST>
 ```

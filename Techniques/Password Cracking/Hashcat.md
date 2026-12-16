@@ -1,16 +1,9 @@
----
-<<<<<<< HEAD
-title: Hashcat
-type: note
-permalink: oscp/techniques/password-cracking/hashcat
----
 =======
 permalink: oscp/techniques/password-cracking/hashcat
 title: Hashcat
 type: note
 ---
 
->>>>>>> origin/main
 
 ## General Hashcat syntax
 ```bash

@@ -37,4 +37,7 @@ for i in $(cat <WORDLIST>.txt);do openssl enc -aes-256-cbc -d -in GZIP.gzip -k $
 bitlocker2john -i <FILE>.vhd > backup.hashes
 ```
 
-#### 2) 
+#### 2) Search `backup.hashes` for first hash
+```bash
+grep "bitlocker\$0" backup.hashes > backup.hash
+```

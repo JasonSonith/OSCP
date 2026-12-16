@@ -85,7 +85,12 @@ sudo mount -o loop /media/bitlocker/dislocker-file /media/bitlockermount
 
 #### If the above doesn't work, try mounting with kernel NTFS
 ```bash
-sudo mount -t 
+sudo mount -t ntfs3 -o loop,ro /media/bitlocker/dislocker-file /media/bitlockermount
+```
+
+
+#### 7) Access Dislocker Mount
+```basj
 ```
 
 

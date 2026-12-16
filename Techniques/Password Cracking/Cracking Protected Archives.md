@@ -83,6 +83,11 @@ sudo dislocker -V /dev/<loop device> -u<PASSWORD> -- /media/bitlocker
 sudo mount -o loop /media/bitlocker/dislocker-file /media/bitlockermount
 ```
 
+#### If the above doesn't work, try mounting with kernel NTFS
+```bash
+sudo mount -t 
+```
+
 
 #### Unmounting
 1) `sudo umount /media/bitlockermount`

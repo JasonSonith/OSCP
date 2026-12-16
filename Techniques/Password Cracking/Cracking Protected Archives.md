@@ -59,7 +59,8 @@ sudo apt-get install dislocker
 
 #### 2) Create two folder to mount the VHD
 ```bash 
-SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
+SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker 
+SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 ```
 
 #### 3) Use `losetup` to configure VHD as loop device

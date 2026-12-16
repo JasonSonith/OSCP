@@ -62,4 +62,9 @@ sudo apt-get install dislocker
 SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 ```
 
-#### 3) 
+#### 3) Use `losetup` to configure VHD as loop device
+```bash
+sudo losetup -f -P <FILE>.vhd
+```
+
+#### 4) 

@@ -90,7 +90,8 @@ sudo mount -t ntfs3 -o loop,ro /media/bitlocker/dislocker-file /media/bitlockerm
 
 
 #### 7) Access Dislocker Mount
-```basj
+```bash
+cd /media/bitlockermount
 ```
 
 

@@ -63,6 +63,10 @@ SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker
 SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 ```
 
+#### 3) Use `losetup` to attach loop device
+```bash
+
+```
 #### 3) Use `lsblk` to find `FSTYPE`
 ```bash
 lsblk -o NAME,SIZE,TYPE,FSTYPE

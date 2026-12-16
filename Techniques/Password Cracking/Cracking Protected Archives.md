@@ -72,3 +72,12 @@ sudo losetup -f -P <FILE>.vhd
 sudo dislocker /dev/loop0p2 -<PASSWORD> -- /media/bitlocker
 ```
 
+#### 5) Mount the drive
+```bash
+sudo mount -o loop /media/bitlocker/dislocker-file /media/bitlockermount
+```
+
+
+#### Unmounting
+1) `sudo umount /media/bitlockermount`
+2) `sudo umount /media/bitlocker`

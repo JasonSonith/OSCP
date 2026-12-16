@@ -1,3 +1,8 @@
+---
+title: Hashcat
+type: note
+permalink: oscp/techniques/password-cracking/hashcat
+---
 
 ## General Hashcat syntax
 ```bash

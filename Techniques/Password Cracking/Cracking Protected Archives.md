@@ -65,14 +65,15 @@ SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
 
 #### 3) Use `losetup` to attach loop device
 ```bash
-
+sudo losetup -fP --show <FILE>.vhd
 ```
-#### 3) Use `lsblk` to find `FSTYPE`
+
+#### 4) Use `lsblk` to find `FSTYPE`
 ```bash
 lsblk -o NAME,SIZE,TYPE,FSTYPE
 ```
 
-#### 4) 
+#### 5) 
 
 #### 4) Decrypted Drive using `dislocker`
 ```bash

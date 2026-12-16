@@ -1,8 +1,16 @@
 ---
+<<<<<<< HEAD
 title: Hashcat
 type: note
 permalink: oscp/techniques/password-cracking/hashcat
 ---
+=======
+permalink: oscp/techniques/password-cracking/hashcat
+title: Hashcat
+type: note
+---
+
+>>>>>>> origin/main
 
 ## General Hashcat syntax
 ```bash
@@ -31,7 +39,7 @@ hashcat -a 0 -m <HASHTYPE> <HASH> <WORDLIST>
 #### Mask Attack
 - Used to define characteristics of the passwords like how many characters it is, how many numbers there are, etc
 
-#### General Syntax (`-a 3`)
+#### General Syntax (`-a 3`) of mask attack
 ```bash
 hashcat -a 3 -m 0 <HASH> <CHARSETS>
 ```

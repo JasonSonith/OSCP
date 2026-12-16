@@ -52,3 +52,14 @@ hashcat -a 0 -m 22100 <HASH> <WORDLIST>
 
 #### Accessing in Linux
 
+#### 1) Install `dislocker`
+```bash
+sudo apt-get install dislocker
+```
+
+#### 2) Create two folder to mount the VHD
+```bash 
+SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlocker SonithGT@htb[/htb]$ sudo mkdir -p /media/bitlockermount
+```
+
+#### 3) 

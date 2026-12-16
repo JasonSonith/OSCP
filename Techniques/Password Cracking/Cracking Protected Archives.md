@@ -46,3 +46,9 @@ grep "bitlocker\$0" backup.hashes > backup.hash
 ```bash
 hashcat -a 0 -m 22100 <HASH> <WORDLIST>
 ```
+
+#### 4) Access Encrypted Drive in Windows
+![[Pasted image 20261215235434.png]]
+
+#### Accessing in Linux
+

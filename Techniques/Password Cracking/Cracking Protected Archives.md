@@ -1,3 +1,8 @@
+---
+permalink: oscp/techniques/password-cracking/cracking-protected-archives
+title: Cracking Protected Archives
+type: note
+---
 
 ## Cracking Zip Files
 

@@ -1,3 +1,9 @@
+---
+permalink: oscp/techniques/password-cracking/hashcat
+title: Hashcat
+type: note
+---
+
 ## General Hashcat syntax
 ```bash
 hashcat -a 0 -m 0 <hashes> [wordlist, rule, mask, ...]

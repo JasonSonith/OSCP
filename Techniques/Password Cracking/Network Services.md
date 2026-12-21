@@ -26,4 +26,5 @@ netexec <proto> <target-IP> -u <user or userlist> -p <password or passwordlist>
 
 ---
 
-## Evil
+## Evil-WinRM
+- Used to communicate with WinRM

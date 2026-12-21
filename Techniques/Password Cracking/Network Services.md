@@ -41,4 +41,9 @@ evil-winrm -i <target-IP> -u <username> -p <password>
 
 ---
 
-## Using 
+## Using Hydra to Brute Force SSH
+
+```bash
+hydra -L <USER LIST> -P <PASSWORD LIST> ssh://<TARGET IP>
+```
+

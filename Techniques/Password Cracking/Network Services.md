@@ -19,6 +19,11 @@ netexec -h
 netexec <PROTOCOL (EXAMPLE: smb)> -h
 ```
 - also supports `NFS`, `FTP`, `SSH`, `WinRM`, `SMB`, `WMI`, `RDP`, `MSSQL`, `LDAP`, and `VNC`
-#### 
+#### Usage
+```bash
+netexec <proto> <target-IP> -u <user or userlist> -p <password or passwordlist>
 ```
-```
+
+---
+
+## Evil

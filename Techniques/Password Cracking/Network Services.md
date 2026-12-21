@@ -53,3 +53,4 @@ hydra -L <USER LIST> -P <PASSWORD LIST> ssh://<TARGET IP>
 ```bash
 hydra -L <USER LIST> -P <PASSWORD LIST> rdp://<TARGET IP>
 ```
+- Us

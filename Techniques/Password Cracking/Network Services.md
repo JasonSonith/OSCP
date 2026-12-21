@@ -34,3 +34,11 @@ netexec <proto> <target-IP> -u <user or userlist> -p <password or passwordlist>
 sudo gem install evil-winrm
 ```
 
+#### Using Evil-WinRM
+```bash
+evil-winrm -i <target-IP> -u <username> -p <password>
+```
+
+---
+
+## Using 

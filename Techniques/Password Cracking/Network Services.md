@@ -61,4 +61,4 @@ hydra -L <USER LIST> -P <PASSWORD LIST> smb://<TARGET IP>
 ```
 - afterwards use Metasploit's `auxiliary/scanner/smb/smb_login` to login to user account
 - or use net exec through `netexec smb <TARGET IP> -u "user" -p "password" --shares`
-- Using `smbclient`: 
+- Using `smbclient`: `smbclient -U user \\\\<TARGET IP>\\SHARENAME`

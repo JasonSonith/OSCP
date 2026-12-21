@@ -5,5 +5,6 @@
 
 #### 1) Installing NetExec
 ```bash
-
+sudo apt-get -y install netexec
 ```
+

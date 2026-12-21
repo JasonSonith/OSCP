@@ -1,7 +1,7 @@
 
-## Attacking WinRM
 
-### Using NetExec
+## Using NetExec
+- Tool used to crack network services
 
 ### Installing NetExec
 ```bash
@@ -18,4 +18,7 @@ netexec -h
 ```bash
 netexec <PROTOCOL (EXAMPLE: smb)> -h
 ```
-- also supports `NFS`, `FTP`, `SSH`, `WinRM`, `SMB`, `WMI`, `RDP`, `MSSQL`, `LDAP`, and 
+- also supports `NFS`, `FTP`, `SSH`, `WinRM`, `SMB`, `WMI`, `RDP`, `MSSQL`, `LDAP`, and `VNC`
+#### 
+```
+```

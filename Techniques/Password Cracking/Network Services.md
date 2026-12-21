@@ -28,3 +28,9 @@ netexec <proto> <target-IP> -u <user or userlist> -p <password or passwordlist>
 
 ## Evil-WinRM
 - Used to communicate with WinRM
+
+#### Installing Evil-WinRM
+```bash
+sudo gem install evil-winrm
+```
+

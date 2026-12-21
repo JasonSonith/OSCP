@@ -16,5 +16,6 @@ netexec -h
 
 #### NetExec Protocol Specific Help
 ```bash
-netexec <PROTOCOL (eXAM)
+netexec <PROTOCOL (EXAMPLE: smb)> -h
 ```
+- also supports `NFS`, `FTP`, `SSH`, `WinRM`, `SMB`, `WMI`, `RDP`, `MSSQL`, `LDAP`, and 

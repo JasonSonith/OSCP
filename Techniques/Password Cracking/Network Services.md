@@ -1,3 +1,9 @@
+---
+permalink: oscp/techniques/password-cracking/network-services
+title: Network Services
+type: note
+---
+
 
 
 ## Using NetExec

@@ -35,12 +35,12 @@ creds search <PRODUCT>
 
 #### Common Router Brand Default Credentials
 
-|**Router Brand**|**Default IP Address**|**Default Username**|**Default Password**|
-|---|---|---|---|
-|3Com|[http://192.168.1.1](http://192.168.1.1/)|admin|Admin|
-|Belkin|[http://192.168.2.1](http://192.168.2.1/)|admin|admin|
-|BenQ|[http://192.168.1.1](http://192.168.1.1/)|admin|Admin|
-|D-Link|[http://192.168.0.1](http://192.168.0.1/)|admin|Admin|
-|Digicom|[http://192.168.1.254](http://192.168.1.254/)|admin|Michelangelo|
-|Linksys|[http://192.168.1.1](http://192.168.1.1/)|admin|Admin|
-|Netgear|[http://192.168.0.1](http://192.168.0.1/)|admin|password|
+| **Router Brand** | **Default IP Address**                        | **Default Username** | **Default Password** |
+| ---------------- | --------------------------------------------- | -------------------- | -------------------- |
+| 3Com             | [http://192.168.1.1](http://192.168.1.1/)     | admin                | Admin                |
+| Belkin           | [http://192.168.2.1](http://192.168.2.1/)     | admin                | admin                |
+| BenQ             | [http://192.168.1.1](http://192.168.1.1/)     | admin                | Admin                |
+| D-Link           | [http://192.168.0.1](http://192.168.0.1/)     | admin                | Admin                |
+| Digicom          | [http://192.168.1.254](http://192.168.1.254/) | admin                | Michelangelo         |
+| Linksys          | [http://192.168.1.1](http://192.168.1.1/)     | admin                | Admin                |
+| Netgear          | [http://192.168.0.1](http://192.168.0.1/)     | admin                | password             |

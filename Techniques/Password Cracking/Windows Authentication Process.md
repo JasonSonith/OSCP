@@ -11,4 +11,5 @@
 ## LSASS
 
 - Has multiple modules and governs all parts of authentication process
+- Located at `%SystemRoot%\System32\Lsass.exe` 
 - 

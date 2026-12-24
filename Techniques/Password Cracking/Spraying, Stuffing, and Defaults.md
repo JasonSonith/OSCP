@@ -12,4 +12,11 @@ netexec <PROTOCOL> <IP OR SUBNET> -u <USERNAME LIST> -p '<PASSWORD>'
 ## Credential Stuffing
 - Attacker uses stolen creds from one service to use it on another service
 
-##
+#### Using `hydra` for credential stuffing
+```bash
+hydra -C <USERNAME LIST> <PROTOCOL>://<IP>
+```
+
+---
+
+## Default Credentials

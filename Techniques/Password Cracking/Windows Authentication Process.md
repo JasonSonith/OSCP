@@ -40,4 +40,6 @@
 
 ![[Pasted image 20261223234206.png]]
 
-- 
+- Credential Manager is a built in feature in Windows that allows users to store and manage credentials used to access network resources, websites, and applications
+- Stored in ```
+C:\Users\[Username]\AppData\Local\Microsoft\[Vault/Credentials]\`

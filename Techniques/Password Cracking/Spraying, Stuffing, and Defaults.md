@@ -20,3 +20,8 @@ hydra -C <USERNAME LIST> <PROTOCOL>://<IP>
 ---
 
 ## Default Credentials
+
+#### Installing Default Credential Cheatsheet
+```bash
+pip3 install defaultcreds-cheat-sheet
+```

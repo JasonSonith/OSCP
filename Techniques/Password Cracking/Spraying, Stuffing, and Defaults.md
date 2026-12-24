@@ -25,3 +25,9 @@ hydra -C <USERNAME LIST> <PROTOCOL>://<IP>
 ```bash
 pip3 install defaultcreds-cheat-sheet
 ```
+- This is basically a wordlist of default credentials that came be aimed at any type of service
+
+#### Using Default Credential Cheatsheet
+```bash
+creds search <PR
+```

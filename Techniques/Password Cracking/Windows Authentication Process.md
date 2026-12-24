@@ -4,3 +4,7 @@
 - `WinLogon` is used for security related interactions such as launching `LogonUI`, handling password changes, and locking/unlocking the workstation
 	- It is the only process that intercepts login requests 
 	- Launches `LogonUI` after login request
+	- Passes user credentials to `LSASS` (Local Security Authority Subsystem Service) to authenticate the user
+
+---
+

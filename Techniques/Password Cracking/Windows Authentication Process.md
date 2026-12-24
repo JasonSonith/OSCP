@@ -47,4 +47,9 @@
 
 ## NTDS
 
-- `NTDS` is a database file that stores active directory data such 
+- `NTDS` is a database file that stores active directory data such as:
+  - User accounts
+  - Group accounts
+  - Computer Accounts
+  - Group Policy Objects
+- `NTDS` allows admins to oversee all systems within the organization

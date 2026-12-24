@@ -30,4 +30,6 @@
 
 ## SAM Database
 
-- `SAM` (Security Account Manager)
+- `SAM` (Security Account Manager) stores user account credentials
+- SAM file is at `%SystemRoot%\system32\config\SAM` (requires system level privileges to use)
+- 

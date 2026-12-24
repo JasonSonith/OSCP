@@ -27,7 +27,9 @@ pip3 install defaultcreds-cheat-sheet
 ```
 - This is basically a wordlist of default credentials that came be aimed at any type of service
 
-#### Using Default Credential Cheatsheet
+#### Using Default Credential Cheat sheet
 ```bash
-creds search <PR
+creds search <PRODUCT>
 ```
+- This will output a list of usernames and passwords that can used against the service or product 
+

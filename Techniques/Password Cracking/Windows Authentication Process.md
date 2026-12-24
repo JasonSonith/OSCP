@@ -32,4 +32,4 @@
 
 - `SAM` (Security Account Manager) stores user account credentials
 - SAM file is at `%SystemRoot%\system32\config\SAM` (requires system level privileges to use)
-- 
+- `syskey.exe` is used to protect files against offline cracking because all accounts are encrypted with system generated key

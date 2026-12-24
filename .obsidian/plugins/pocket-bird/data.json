@@ -4,7 +4,8 @@
     "barnSwallow",
     "blueJay",
     "houseFinch",
-    "carolinaWren"
+    "carolinaWren",
+    "blackCappedChickadee"
   ],
   "currentSpecies": "bluebird",
   "unlockedHats": [
@@ -13,6 +14,6 @@
     "top-hat",
     "cowboy-hat"
   ],
-  "currentHat": "straw-hat",
+  "currentHat": "cowboy-hat",
   "settings": {}
 }

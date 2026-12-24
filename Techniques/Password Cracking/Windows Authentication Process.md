@@ -26,3 +26,8 @@
 |`Ntdsa.dll`|Directory System Agent (DSA) that manages the Active Directory database (ntds.dit), processes LDAP queries, and handles replication between domain controllers. Only loaded on Domain Controllers.|
 
 
+---
+
+## SAM Database
+
+- `SAM` (Security Account Manager)

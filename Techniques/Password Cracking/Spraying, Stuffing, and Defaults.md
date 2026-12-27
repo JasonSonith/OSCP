@@ -1,3 +1,8 @@
+---
+title: Spraying, Stuffing, and Defaults
+type: note
+permalink: oscp/techniques/password-cracking/spraying-stuffing-and-defaults
+---
 
 ## Password Spraying
 - attempting brute force of single password against many user accounts

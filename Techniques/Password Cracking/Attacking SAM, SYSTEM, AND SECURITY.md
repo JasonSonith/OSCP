@@ -74,3 +74,9 @@ sudo hashcat -m 1000 <HASHES>.txt
 ```bash
 hashcat -m 2100 '$DCC2$10240#administrator#23d97555681813db79b2ade4b4a6ff25' /usr/share/wordlists/rockyou.txt
 ```
+
+---
+
+## DPAPI
+- DPAPI is Data Protection Application Programming Interface
+- DPAPI hashes are dumped from `hklm security`

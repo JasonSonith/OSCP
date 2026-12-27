@@ -60,5 +60,12 @@ python3 /usr/share/doc/python3-impacket/examples/secretsdump.py -sam sam.save -s
 ---
 
 ## Cracking Hashes with Hashcat
-`
+
+```bash
+sudo hashcat -m 1000 <HASHES>.txt
 ```
+
+---
+
+## DCC2 Hashes
+- `hklm\security` co

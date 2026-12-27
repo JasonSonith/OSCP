@@ -68,4 +68,9 @@ sudo hashcat -m 1000 <HASHES>.txt
 ---
 
 ## DCC2 Hashes
-- `hklm\security` co
+- `hklm\security` contain domain logon info in the form of a *DCC2*d hash
+
+#### Using hash cat
+```bash
+hashcat -m 2100 '$DCC2$10240#administrator#23d97555681813db79b2ade4b4a6ff25' /usr/share/wordlists/rockyou.txt
+```

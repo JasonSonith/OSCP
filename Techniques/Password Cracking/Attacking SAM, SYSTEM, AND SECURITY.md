@@ -92,3 +92,7 @@ hashcat -m 2100 '$DCC2$10240#administrator#23d97555681813db79b2ade4b4a6ff25' /us
 | `Credential Manager`        | Saved credentials for accessing shared resources, joining Wireless networks, VPNs and more. |
 
 #### Decrypting using `mimikatz.exe`
+####
+```powershell
+
+```

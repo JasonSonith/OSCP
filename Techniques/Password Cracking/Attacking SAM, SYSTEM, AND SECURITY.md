@@ -1,3 +1,9 @@
+---
+title: Attacking SAM, SYSTEM, AND SECURITY
+type: note
+permalink: oscp/techniques/password-cracking/attacking-sam-system-and-security
+---
+
 ## Registry Hives
 
 #### Three Types of Registry Hives
@@ -113,5 +119,5 @@ netexec smb <TARGET IP> --local-auth -u <USERNAME> -p <PASSWORD> --lsa
 
 #### Dumping SAM Remotely
 ```bash
-netexec smb <TARGET IP> 
+netexec smb <TARGET IP> --local-auth -u <USERNAME> -p <PASSWORD> --sam
 ```

@@ -81,12 +81,14 @@ hashcat -m 2100 '$DCC2$10240#administrator#23d97555681813db79b2ade4b4a6ff25' /us
 - DPAPI is Data Protection Application Programming Interface
 - DPAPI hashes are dumped from `hklm security`
 - DPAPI is a set of APIs in Windows OS used to encryption/decryption of data blobs
-
+- Impacket's `dpapi`, `mimikatz`, or `DonPAPI` can be used to decrypt the hashes
 #### Applications that use DPAPI
-|Applications|Use of DPAPI|
-|---|---|
-|`Internet Explorer`|Password form auto-completion data (username and password for saved sites).|
-|`Google Chrome`|Password form auto-completion data (username and password for saved sites).|
-|`Outlook`|Passwords for email accounts.|
-|`Remote Desktop Connection`|Saved credentials for connections to remote machines.|
-|`Credential Manager`|Saved credentials for accessing shared resources, joining Wireless networks, VPNs and more.|
+| Applications                | Use of DPAPI                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------- |
+| `Internet Explorer`         | Password form auto-completion data (username and password for saved sites).                 |
+| `Google Chrome`             | Password form auto-completion data (username and password for saved sites).                 |
+| `Outlook`                   | Passwords for email accounts.                                                               |
+| `Remote Desktop Connection` | Saved credentials for connections to remote machines.                                       |
+| `Credential Manager`        | Saved credentials for accessing shared resources, joining Wireless networks, VPNs and more. |
+
+#### Decrypting using `mimikatz.exe`

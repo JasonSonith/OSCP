@@ -23,5 +23,8 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 ![[Pasted image 20261227182731.png]]
 
 1) Open task manager
-2) Selectg Processes
-3) Find and right click **
+2) Select Processes
+3) Find and right click *Local Security Authority Process*
+4) Select *Create Dump File*
+
+- After doing the above steps a file called `lsass.DMP` is saved to 

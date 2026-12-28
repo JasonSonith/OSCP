@@ -1,3 +1,9 @@
+---
+title: Attacking LSASS
+type: note
+permalink: oscp/techniques/password-cracking/attacking-lsass
+---
+
 ## Overview
 
 - Responsible for enforcing security policies, handling user auth, and storing sensitive credentials in memory
@@ -10,3 +16,5 @@
 	  4) Writes to windows' security log
 
 ---
+
+## Dumping LSASS process memory

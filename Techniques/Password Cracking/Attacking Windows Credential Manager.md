@@ -61,3 +61,5 @@ runas /savecred /user:SRV01\mcharles cmd
 ## Extracting Credentials with Mimikatz
 
 ![[Pasted image 20261228170956.png]]
+```
+```

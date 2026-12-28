@@ -9,3 +9,11 @@
 	-`%SystemRoot%\System32\config\systemprofile\AppData\Roaming\Microsoft\Vault\`
 
 - Each vault has a `Policy.vpol` that contains AES keys to encrypt the credentials 
+
+
+#### Two Types of Credentials Windows Stores
+
+|Name|Description|
+|---|---|
+|Web Credentials|Credentials associated with websites and online accounts. This locker is used by Internet Explorer and legacy versions of Microsoft Edge.|
+|Windows Credentials|Used to store login tokens for various services such as OneDrive, and credentials related to domain users, local network resources, services, and shared directories.|

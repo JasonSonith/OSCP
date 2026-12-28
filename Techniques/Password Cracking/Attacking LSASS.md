@@ -1,3 +1,12 @@
 ## Overview
 
 - Responsible for enforcing security policies, handling user auth, and storing sensitive credentials in memory
+![[Pasted image 20261227181426.png]]
+
+- After logging in, LSASS:
+	  1) Caches credentials locally in memory
+	  2) Creates an access token
+	  3) Enforces Security Policies
+	  4) Writes to windows' security log
+
+---

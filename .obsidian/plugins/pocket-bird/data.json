@@ -14,7 +14,8 @@
     "straw-hat",
     "top-hat",
     "cowboy-hat",
-    "fez"
+    "fez",
+    "viking-helmet"
   ],
   "currentHat": "cowboy-hat",
   "settings": {}

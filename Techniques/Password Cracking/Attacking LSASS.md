@@ -18,3 +18,10 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 ---
 
 ## Dumping LSASS process memory
+
+#### Using Task Manager
+![[Pasted image 20261227182731.png]]
+
+1) Open task manager
+2) Selectg Processes
+3) Find and right click **

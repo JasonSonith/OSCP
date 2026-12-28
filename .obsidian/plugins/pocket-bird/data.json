@@ -5,9 +5,10 @@
     "blueJay",
     "houseFinch",
     "carolinaWren",
-    "blackCappedChickadee"
+    "blackCappedChickadee",
+    "scarletRobin"
   ],
-  "currentSpecies": "bluebird",
+  "currentSpecies": "scarletRobin",
   "unlockedHats": [
     "none",
     "straw-hat",

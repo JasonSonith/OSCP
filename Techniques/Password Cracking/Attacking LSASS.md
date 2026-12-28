@@ -27,4 +27,11 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 3) Find and right click *Local Security Authority Process*
 4) Select *Create Dump File*
 
-- After doing the above steps a file called `lsass.DMP` is saved to 
+- After doing the above steps a file called `lsass.DMP` is saved to `%temp%` 
+	- This can be transferred to attack host
+
+---
+
+#### Rundll32.exe & Comsvcs.dll method
+
+- 

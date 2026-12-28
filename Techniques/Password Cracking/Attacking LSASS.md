@@ -75,3 +75,5 @@ luid 1354633
         password (hex)
 ```
 - This is `WDIGEST` which is shows password in clear-text if enabled
+- Modern OS have WDIGEST disabled
+

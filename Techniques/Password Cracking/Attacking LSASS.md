@@ -77,3 +77,11 @@ luid 1354633
 - This is `WDIGEST` which is shows password in clear-text if enabled
 - Modern OS have WDIGEST disabled
 
+```bash
+  == DPAPI [14ab89]==
+        luid 1354633
+        key_guid 3e1d1091-b792-45df-ab8e-c66af044d69b
+        masterkey e8bc2faf77e7bd1891c0e49f0dea9d447a491107ef5b25b9929071f68db5b0d55bf05df5a474d9bd94d98be4b4ddb690e6d8307a86be6f81be0d554f195fba92
+        sha1_masterkey 52e758b6120389898f7fae553ac8172b43221605
+```
+- This is `DPAPI` which can show a master key that can be used to decrypt secrests of each application using DPA

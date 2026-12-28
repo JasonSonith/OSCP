@@ -8,4 +8,4 @@
 	- `%ProgramData%\Microsoft\Vault\`
 	-`%SystemRoot%\System32\config\systemprofile\AppData\Roaming\Microsoft\Vault\`
 
-- 
+- Each vault has a `Policy.vpol` that contains AES keys to encrypt the credentials 

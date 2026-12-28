@@ -31,7 +31,9 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 	- This can be transferred to attack host
 #### Rundll32.exe & Comsvcs.dll method
 
-#### 1) Find PID of `lsass.exe`
-```powershell
+#### 1) Find PID of `lsass.exe` in Command prompt
+```cmd
 tasklist /svc
 ```
+- `Get-Process lsass` can be used in Powershell
+#### 2) Create a dump file using Powershell

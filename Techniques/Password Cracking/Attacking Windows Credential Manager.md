@@ -52,4 +52,8 @@ Currently stored credentials:
 | User            | The user account associated with the credential.                                                                                                           |
 | Persistence<br> | Some credentials indicate whether a credential is saved persistently on the computer; credentials marked with `Local machine persistence` survive reboots. |
 
-#### Using `runas` to imperso
+#### Using `runas` to impersonate stored user
+```cmd
+runas /savecred /user:SRV01\mcharles cmd
+Attempting to start cmd as user "SRV01\mcharles" 
+```

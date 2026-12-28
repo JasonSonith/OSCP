@@ -65,4 +65,13 @@ luid 1354633
         SHA1: cba4e545b7ec918129725154b29f055e4cd5aea8
         DPAPI: NA
 ```
-- This is a *MSV* dump 
+- This is a *MSV* dump that shows an active logon session with hashes
+
+```bash
+  == WDIGEST [14ab89]==
+        username bob
+        domainname DESKTOP-33E7O54
+        password None
+        password (hex)
+```
+- This is `WDIGEST` which is shows password in clear-text if enabled

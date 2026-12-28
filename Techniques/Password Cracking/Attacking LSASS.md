@@ -84,4 +84,4 @@ luid 1354633
         masterkey e8bc2faf77e7bd1891c0e49f0dea9d447a491107ef5b25b9929071f68db5b0d55bf05df5a474d9bd94d98be4b4ddb690e6d8307a86be6f81be0d554f195fba92
         sha1_masterkey 52e758b6120389898f7fae553ac8172b43221605
 ```
-- This is `DPAPI` which can show a master key that can be used to decrypt secrests of each application using DPA
+- This is `DPAPI` which can show a master key that can be used to decrypt secrets of each application using DPAPI

@@ -1,4 +1,4 @@
 
 ## Overview
 
-- *Credential Manager* stores credet
+- *Credential Manager* stores credentials relevant to other systems and websites

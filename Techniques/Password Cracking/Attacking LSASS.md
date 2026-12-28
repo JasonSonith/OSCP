@@ -29,9 +29,9 @@ permalink: oscp/techniques/password-cracking/attacking-lsass
 
 - After doing the above steps a file called `lsass.DMP` is saved to `%temp%` 
 	- This can be transferred to attack host
-
----
-
 #### Rundll32.exe & Comsvcs.dll method
 
-- 
+#### 1) Find PID of `lsass.exe`
+```powershell
+tasklist /svc
+```

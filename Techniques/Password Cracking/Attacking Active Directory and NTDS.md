@@ -28,4 +28,7 @@
 | `nickname`                          | doedoehacksstuff                      |
 - Google domain names such as `@inlanefreight.com` can get valid emails
 
-#### Creating Custom list of usernames
+#### Creating Custom list of usernames through `username-anarchy`
+```bash
+
+```

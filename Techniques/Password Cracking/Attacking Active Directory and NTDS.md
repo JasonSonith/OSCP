@@ -6,4 +6,4 @@
 	  2) Credentials get routed through NTLM or Kerberos
 	  3) Uses Netlogon to send them to AD (Active Directory), `Ntdsa.dll`
 
-- Once PC joins doma
+- Once PC joins domain, it doesn't ask local SAM, it asks for Domain Controller instead

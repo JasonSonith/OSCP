@@ -8,3 +8,7 @@
 
 - Once PC joins domain, it doesn't ask local SAM, it asks for Domain Controller instead
 	- However to login to a local account, use the hostname before the username (Example: `WS01\nameofuser`)
+
+---
+
+## Dictionary 

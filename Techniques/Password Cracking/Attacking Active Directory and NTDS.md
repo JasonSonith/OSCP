@@ -26,3 +26,4 @@
 | `firstname.lastname`                | jane.doe                              |
 | `lastname.firstname`                | doe.jane                              |
 | `nickname`                          | doedoehacksstuff                      |
+- Google domain names such as 

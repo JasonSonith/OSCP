@@ -30,5 +30,5 @@
 
 #### Creating Custom list of usernames through `username-anarchy`
 ```bash
-
+./username-anarchy -i <INPUT FILE FOR NAMES)
 ```

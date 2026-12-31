@@ -55,3 +55,12 @@ netexec smb 10.129.201.57 -u bwilliamson -p /usr/share/wordlists/fasttrack.txt
 evil-winrm -i <TARGET IP> -u <USERNAME> -p '<PASSWORD>'
 ```
 
+#### Checking local group membership
+```bash
+net localgroup
+```
+
+#### Checking user account privileges including domain
+```bash
+net user bwilliamson
+```

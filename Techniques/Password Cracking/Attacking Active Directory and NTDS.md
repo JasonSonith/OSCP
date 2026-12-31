@@ -14,4 +14,15 @@
 ## Dictionary attack against AD accounts using NetExec
 
 - Can get rather noisy
+- Usernames can be crafted based off researching for what employees work at a company
 
+#### Common username crafting conventions
+
+| Username convention                 | Practical example for `Jane Jill Doe` |
+| ----------------------------------- | ------------------------------------- |
+| `firstinitiallastname`              | jdoe                                  |
+| `firstinitialmiddleinitiallastname` | jjdoe                                 |
+| `firstnamelastname`                 | janedoe                               |
+| `firstname.lastname`                | jane.doe                              |
+| `lastname.firstname`                | doe.jane                              |
+| `nickname`                          | doedoehacksstuff                      |

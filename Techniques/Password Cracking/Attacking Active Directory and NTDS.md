@@ -52,5 +52,6 @@ netexec smb 10.129.201.57 -u bwilliamson -p /usr/share/wordlists/fasttrack.txt
 
 #### Connecting to DC with `evil-winrm`
 ```bash
-evil-winrm -
+evil-winrm -i <TARGET IP> -u <USERNAME> -p '<PASSWORD>'
 ```
+

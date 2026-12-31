@@ -11,4 +11,6 @@
 
 ---
 
-## Dictionary 
+## Dictionary attack against AD accounts using NetExec
+
+- Can get rather noisy

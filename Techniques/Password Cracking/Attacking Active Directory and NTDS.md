@@ -26,4 +26,6 @@
 | `firstname.lastname`                | jane.doe                              |
 | `lastname.firstname`                | doe.jane                              |
 | `nickname`                          | doedoehacksstuff                      |
-- Google domain names such as 
+- Google domain names such as `@inlanefreight.com` can get valid emails
+
+#### Creating Custom list of usernames

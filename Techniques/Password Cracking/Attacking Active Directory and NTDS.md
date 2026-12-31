@@ -32,3 +32,8 @@
 ```bash
 ./username-anarchy -i <INPUT FILE FOR NAMES)
 ```
+
+#### Enumerating Users with kerbrute
+```bash
+./kerbrute_linux_amd64 userenum --dc <TARGET IP> --domain <DOMAIN NAME: EXAMPLE: inlanefreight. names.txt
+```

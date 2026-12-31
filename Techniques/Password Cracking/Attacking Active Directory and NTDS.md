@@ -42,3 +42,9 @@
 ```bash
 netexec smb 10.129.201.57 -u bwilliamson -p /usr/share/wordlists/fasttrack.txt
 ```
+
+---
+
+## Capturing `NTDS.dit`
+
+- `NTDS.dit` is used to find and organize network resoruces

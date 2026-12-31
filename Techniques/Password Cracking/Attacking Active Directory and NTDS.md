@@ -35,5 +35,10 @@
 
 #### Enumerating Users with kerbrute
 ```bash
-./kerbrute_linux_amd64 userenum --dc <TARGET IP> --domain <DOMAIN NAME: EXAMPLE: inlanefreight. names.txt
+./kerbrute_linux_amd64 userenum --dc <TARGET IP> --domain <DOMAIN NAME: EXAMPLE: inlanefreight.local> <FILE OF NAMES>
+```
+
+#### Enumerating Users with `netexec`
+```bash
+netexec smb 10.129.201.57 -u bwilliamson -p /usr/share/wordlists/fasttrack.txt
 ```

